@@ -1,0 +1,170 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>18/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed Nov 26 20:37:45 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>42 seconds (42982 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testproject.QaBrainsLogtest.validcredential()'><b>validcredential</b><br>Test class: testproject.QaBrainsLogtest</td>
+<td></td>
+<td>5</td>
+<td>testproject.QaBrainsLogtest@1ce24091</td></tr>
+<tr>
+<td title='testproject.QaBrainsHomepageTest.logos()'><b>logos</b><br>Test class: testproject.QaBrainsHomepageTest</td>
+<td></td>
+<td>0</td>
+<td>testproject.QaBrainsHomepageTest@3a52dba3</td></tr>
+<tr>
+<td title='testproject.QaBrainsHomepageTest.navigate()'><b>navigate</b><br>Test class: testproject.QaBrainsHomepageTest</td>
+<td></td>
+<td>0</td>
+<td>testproject.QaBrainsHomepageTest@3a52dba3</td></tr>
+<tr>
+<td title='testproject.QaBrainsHomepageTest.picon()'><b>picon</b><br>Test class: testproject.QaBrainsHomepageTest</td>
+<td></td>
+<td>0</td>
+<td>testproject.QaBrainsHomepageTest@3a52dba3</td></tr>
+<tr>
+<td title='testproject.QaBrainsHomepageTest.cicon()'><b>cicon</b><br>Test class: testproject.QaBrainsHomepageTest</td>
+<td></td>
+<td>0</td>
+<td>testproject.QaBrainsHomepageTest@3a52dba3</td></tr>
+<tr>
+<td title='testproject.QaBrainsHomepageTest.wishlistbutton()'><b>wishlistbutton</b><br>Test class: testproject.QaBrainsHomepageTest</td>
+<td></td>
+<td>0</td>
+<td>testproject.QaBrainsHomepageTest@3a52dba3</td></tr>
+<tr>
+<td title='testproject.QaBrainsProductTest.productitem2()'><b>productitem2</b><br>Test class: testproject.QaBrainsProductTest</td>
+<td></td>
+<td>1</td>
+<td>testproject.QaBrainsProductTest@2a5c8d3f</td></tr>
+<tr>
+<td title='testproject.QaBrainsLogtest.clearthetext1()'><b>clearthetext1</b><br>Test class: testproject.QaBrainsLogtest</td>
+<td></td>
+<td>0</td>
+<td>testproject.QaBrainsLogtest@1ce24091</td></tr>
+<tr>
+<td title='testproject.QaBrainsHomepageTest.lhorder()'><b>lhorder</b><br>Test class: testproject.QaBrainsHomepageTest</td>
+<td></td>
+<td>0</td>
+<td>testproject.QaBrainsHomepageTest@3a52dba3</td></tr>
+<tr>
+<td title='testproject.QaBrainsHomepageTest.links()'><b>links</b><br>Test class: testproject.QaBrainsHomepageTest</td>
+<td></td>
+<td>0</td>
+<td>testproject.QaBrainsHomepageTest@3a52dba3</td></tr>
+<tr>
+<td title='testproject.QaBrainsLogtest.invalidcredential()'><b>invalidcredential</b><br>Test class: testproject.QaBrainsLogtest</td>
+<td></td>
+<td>5</td>
+<td>testproject.QaBrainsLogtest@1ce24091</td></tr>
+<tr>
+<td title='testproject.QaBrainsCartTest.cartpage1()'><b>cartpage1</b><br>Test class: testproject.QaBrainsCartTest</td>
+<td></td>
+<td>5</td>
+<td>testproject.QaBrainsCartTest@752325ad</td></tr>
+<tr>
+<td title='testproject.QaBrainsHomepageTest.wishmessage()'><b>wishmessage</b><br>Test class: testproject.QaBrainsHomepageTest</td>
+<td></td>
+<td>0</td>
+<td>testproject.QaBrainsHomepageTest@3a52dba3</td></tr>
+<tr>
+<td title='testproject.QaBrainsCartTest.cartpage2()'><b>cartpage2</b><br>Test class: testproject.QaBrainsCartTest</td>
+<td></td>
+<td>1</td>
+<td>testproject.QaBrainsCartTest@752325ad</td></tr>
+<tr>
+<td title='testproject.QaBrainsHomepageTest.product()'><b>product</b><br>Test class: testproject.QaBrainsHomepageTest</td>
+<td></td>
+<td>0</td>
+<td>testproject.QaBrainsHomepageTest@3a52dba3</td></tr>
+<tr>
+<td title='testproject.QaBrainsProductTest.productitem1()'><b>productitem1</b><br>Test class: testproject.QaBrainsProductTest</td>
+<td></td>
+<td>4</td>
+<td>testproject.QaBrainsProductTest@2a5c8d3f</td></tr>
+<tr>
+<td title='testproject.QaBrainsProductTest.removefromcart()'><b>removefromcart</b><br>Test class: testproject.QaBrainsProductTest</td>
+<td></td>
+<td>3</td>
+<td>testproject.QaBrainsProductTest@2a5c8d3f</td></tr>
+<tr>
+<td title='testproject.QaBrainCheckoutTest.checkoutpg()'><b>checkoutpg</b><br>Test class: testproject.QaBrainCheckoutTest</td>
+<td></td>
+<td>7</td>
+<td>testproject.QaBrainCheckoutTest@279fedbd</td></tr>
+</table><p>
+</body>
+</html>
