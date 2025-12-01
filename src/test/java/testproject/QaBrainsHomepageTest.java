@@ -14,7 +14,7 @@ public class QaBrainsHomepageTest extends QaBrainsBase {
 		String expurl="https://practice.qabrains.com/ecommerce";
 		String actualurl=ho.navigation();
 		Assert.assertEquals(actualurl, expurl);
-		System.out.println("the login page navigated to homepagea after clicking login");
+		System.out.println("the login page navigated to homepage after clicking login");
 	}
 	
 
